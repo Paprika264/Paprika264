@@ -1,16 +1,16 @@
-## Hi there 👋
+# Morning, I'm Paprika264 🚀
 
-<!--
-**Paprika264/Paprika264** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning by breaking. Open-source maintainer.
 
-Here are some ideas to get you started:
+> Hi there. Product engineer, Go & Docker enjoyer. Loves fishing and manga. ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a open-source maintainer. Creating with code. Based in New York, NY.
+
+**Which languages do you speak?**
+Native Thai, conversational Mandarin.
+
+**Any fun fact?**
+I debug better after coffee.
+
+_That's all for now — have a great day._
